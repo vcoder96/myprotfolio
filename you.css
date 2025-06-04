@@ -530,8 +530,9 @@ a{
 }
 .navbar-items a{
     color: white;
-    transition: 0.4s;
+    transition: 0.14s;
 }
+
 .navbar-items a:hover{
     background: -webkit-linear-gradient(#36D1DC, #c51da6);
   -webkit-background-clip: text;
